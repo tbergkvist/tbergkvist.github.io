@@ -6,24 +6,7 @@
     <link>https://teo.bergkvist.io/</link>
     <atom:link href="https://teo.bergkvist.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Sep 2026 20:11:53 +0000</lastBuildDate>
-    <item>
-      <title>I gave my Mac a burglar alarm</title>
-      <link>https://teo.bergkvist.io/blog/i-gave-my-mac-a-burglar-alarm.html</link>
-      <guid>https://teo.bergkvist.io/blog/i-gave-my-mac-a-burglar-alarm.html</guid>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-      <description>&lt;p&gt;Today I open-sourced &lt;a href=&quot;https://crookcooked.github.io/crookcooked/&quot;&gt;crookcooked&lt;/a&gt;. It is an anti-theft system for your Mac. &lt;/p&gt;
-&lt;p&gt;I created crookcooked because I felt anxious leaving my macbook in public places, when for example going to the toilet. I often work on my mac at cafés, libraries, and other places. After hacking for hours, a break is inevitable. That&#x27;s when crookcooked is useful.&lt;/p&gt;
-&lt;p&gt;If someone tries to steal my precious macbook while I&#x27;m away, it will:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Scream&lt;/li&gt;
-  &lt;li&gt;Record the thief and send me the video&lt;/li&gt;
-  &lt;li&gt;Notify my phone and show me a live view&lt;/li&gt;
-  &lt;li&gt;Optional: detect if someone is peeking at the computer, potentially being a thief, and show them a mugshot of themselves!&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;All behind the apple lock screen.&lt;/p&gt;
-&lt;p&gt;I built this a while back, but found myself using it quite often, so I thought it might be of use to other people as well.&lt;/p&gt;</description>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 13:26:21 +0000</lastBuildDate>
     <item>
       <title>Reflections on a Test Beam</title>
       <link>https://teo.bergkvist.io/blog/reflections_on_a_test_beam.html</link>

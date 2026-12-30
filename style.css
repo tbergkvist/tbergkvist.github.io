@@ -160,6 +160,25 @@ img.img-small { display: block; margin: 1rem auto; max-width: 60%; }
 
 hr { border: 0; border-top: 2px solid var(--muted); margin: 2rem 0; }
 
+#contact { display: grid; gap: 0.75rem; margin-top: 0.75rem; text-align: left; }
+#contact label { color: var(--muted); font-size: 0.9rem; }
+#contact output { color: var(--muted); font-size: 0.9rem; margin-left: 0.5rem; }
+
+#contact label input, #contact textarea {
+  background: none;
+  border: 2px solid var(--muted);
+  border-radius: 0;
+  box-sizing: border-box;
+  color: var(--text);
+  display: block;
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.3rem 0.5rem;
+  width: 100%;
+}
+
+#contact textarea { resize: vertical; }
+
 .post-list { list-style: none; padding: 0; }
 
 .post-list li {
